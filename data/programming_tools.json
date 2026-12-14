@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "catalog_version": "1.0.0",
+  "updated_at": "2026-12-14",
+  "description": "Programlama cihazı referans kataloğu. ECU bazında kesin destek, üretici protokol listesi ve donanım/sürüm eşleşmesiyle doğrulanmalıdır.",
+  "tools": [
+    {"id":"pcmflash","name":"PCMFlash","vendor":"PCMFlash","category":"ECU programming","website":"https://www.pcmflash.ru/downloads/english.html","description":"Modül numarası, ECU ailesi ve üretici bağlantı dokümanları için referans.","connection_note":"Modül numarası tek başına yeterli değildir. ECU donanım/yazılım varyantı ve modül dokümanı birlikte kontrol edilmelidir.","verification":"exact_ecu_match_required","tags":["module","bench","boot","obd","pinout"]},
+    {"id":"flex","name":"FLEX / Magicmotorsport","vendor":"Magicmotorsport","category":"ECU/TCU programming","website":"https://www.magicmotorsport.com/","description":"FLEX cihaz ailesi için ECU/TCU protokol ve bağlantı referansları.","connection_note":"Kesin çalışma modu ve kablo/adaptör, FLEX protokolü ile ECU varyantına göre belirlenir.","verification":"exact_ecu_match_required","tags":["ecu","tcu","bench","boot","obd"]},
+    {"id":"autotuner","name":"AutoTuner","vendor":"AutoTuner","category":"ECU/TCU programming","website":"https://www.autotuner.com/","description":"AutoTuner destek ve protokol dokümanlarına hızlı erişim.","connection_note":"Araç/ECU bazlı destek listesi ve cihaz sürümü kontrol edilmelidir.","verification":"exact_ecu_match_required","tags":["ecu","tcu","bench","boot","obd"]},
+    {"id":"kess-ktag","name":"KESS / K-TAG","vendor":"Alientech","category":"ECU programming","website":"https://www.alientech-tools.com/","description":"KESS ve K-TAG cihaz aileleri için üretici referansları.","connection_note":"KESS ve K-TAG farklı cihaz aileleridir. Protokol ve bağlantı yöntemi ayrı doğrulanmalıdır.","verification":"exact_ecu_match_required","tags":["kess","ktag","obd","bench","boot"]},
+    {"id":"sm2-pro","name":"SM2 Pro","vendor":"SM2 Pro","category":"J2534 / ECU programming","website":null,"description":"SM2 Pro donanımı için cihaz ve protokol notları.","connection_note":"Üreticiye ait güncel protokol listesi ve donanım revizyonu doğrulanmadan pin bağlantısı uygulanmamalıdır.","verification":"source_required","tags":["j2534","bench","obd","protocol"]},
+    {"id":"hexprog2","name":"Hexprog2","vendor":"Hexprog2","category":"ECU/TCU programming","website":null,"description":"Hexprog2 cihazı için ECU/TCU bağlantı ve protokol referansları.","connection_note":"Tam cihaz sürümü, adaptör ve ECU varyantı eşleştirilmelidir.","verification":"source_required","tags":["ecu","tcu","bench","boot","bsl"]},
+    {"id":"j2534","name":"Diğer J2534 Cihazları","vendor":"Çoklu üretici","category":"Pass-Thru interface","website":"https://www.sae.org/standards/content/j2534/","description":"SAE J2534 Pass-Thru arayüzleri için genel teknik referans.","connection_note":"J2534 arayüz standardı, tek başına ECU programlama protokolü veya pinout anlamına gelmez. OEM yazılımı ve arayüz uyumluluğu ayrıca gerekir.","verification":"standard_reference","tags":["j2534","pass-thru","obd","can"]},
+    {"id":"powergate","name":"Alientech Powergate","vendor":"Alientech","category":"Vehicle programming interface","website":"https://www.alientech-tools.com/powergate/","description":"Powergate cihaz ailesi için üretici ürün ve destek referansları.","connection_note":"Powergate kullanım senaryosu ve araç kapsamı üreticinin güncel destek listesine göre doğrulanmalıdır.","verification":"exact_vehicle_match_required","tags":["powergate","vehicle","obd"]}
+  ],
+  "method_categories": [
+    {"id":"obd","name":"OBD","description":"Araç teşhis soketi üzerinden bağlantı. Araç, protokol ve cihaz desteği doğrulanmalıdır."},
+    {"id":"bench","name":"BENCH","description":"ECU araç dışında, uygun besleme ve haberleşme bağlantılarıyla çalışma."},
+    {"id":"boot","name":"BOOT / SERVICE","description":"ECU/MCU servis veya boot erişimi. Tam işlemci ve donanım revizyonu kritik önemdedir."},
+    {"id":"bdm-jtag","name":"BDM / JTAG","description":"Desteklenen işlemci ve kartlarda debug/programlama arayüzü."},
+    {"id":"j2534","name":"J2534 PASS-THRU","description":"SAE J2534 uyumlu arayüz üzerinden OEM/uyumlu yazılımla haberleşme."}
+  ],
+  "connection_records": []
+}
